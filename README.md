@@ -66,7 +66,7 @@ Quinto ícone (caderno com lápis). À esquerda, a lista de receitas com a image
 
 **Exemplo de PDF gerado:**
 
-![PDF da receita](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/afc981c2623ffc908310ae78079e43a7485979c4/PDF%20Receita.png)
+![PDF da receita](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/46539320cdedee275ba5b522aeb9de6cb7ecb351/PDF%20Receita.png)
 
 ---
 
