@@ -8,15 +8,12 @@ Este é um sistema desenvolvido em **Excel com VBA** para apoiar o controle de c
 
 ## 🚀 Como executar o projeto
 
-1. Clone este repositório em sua máquina local:
-
-```bash
-git clone https://github.com/CleitonDos/sistema-confeitaria-vba.git
-```
-
-2. Abra o arquivo **`Custo de Produção.xlsm`** no **Microsoft Excel para desktop** (Windows ou Mac).
-3. Se aparecer a barra amarela de **"Aviso de Segurança"**, clique em **Habilitar Conteúdo**. Sem isso, os botões e formulários não funcionam.
-4. Clique no botão **FORMULÁRIO** para abrir o sistema.
+1. Acesse a página do repositório no GitHub, clique no botão verde **Code** e selecione **Download ZIP**.
+2. Extraia (**descompacte**) o arquivo `.zip` em uma pasta no seu computador.
+3. Clique com o **botão direito** sobre o arquivo **`Custo de Produção.xlsm`**, vá em **Propriedades**, marque a opção **Desbloquear** (na parte inferior da aba *Geral*, se aparecer) e clique em **OK**.
+4. Abra o arquivo **`Custo de Produção.xlsm`** no **Microsoft Excel para desktop** (Windows ou Mac).
+5. Se aparecer a barra amarela de **"Aviso de Segurança"**, clique em **Habilitar Conteúdo**. Sem isso, os botões e formulários não funcionam.
+6. Clique no botão **FORMULÁRIO** para abrir o sistema.
 
 > ⚠️ O sistema não funciona corretamente no Excel da Web (navegador).
 
