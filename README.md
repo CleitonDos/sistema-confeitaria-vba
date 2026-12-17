@@ -38,7 +38,7 @@ Ao abrir a planilha, o botão **FORMULÁRIO** abre a janela onde o usuário nave
 
 Lista todos os produtos cadastrados com os custos de massa, recheio, gás e embalagem, o rendimento, o custo unitário e o custo total. Dê um **duplo clique** sobre a receita para ver a foto do produto pronto.
 
-![Relatório de custo de produção](prints/relatorio-custo-producao.png)
+![Relatório de custo de produção](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/f4f035108e7974842b2084bb88b986987be9281c/tela%20inicial%20ao%20abrir%20formulario.png)
 
 ### Cadastro de matéria-prima
 
