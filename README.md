@@ -72,7 +72,7 @@ Quinto ícone (caderno com lápis). À esquerda, a lista de receitas com a image
 
 ## 🎥 Vídeo: como cadastrar matéria-prima
 
-Assista ao passo a passo do cadastro de matéria-prima: **[clique aqui para ver o vídeo](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/6ca5e2b4e0c2c4916f49795d4894bb38b78d5b23/V%C3%ADdeo%20Cadastro%20de%20Materia%20Prima%20.mp4)**
+Assista ao passo a passo do cadastro de matéria-prima: **[clique aqui para ver o vídeo](https://github.com/user-attachments/assets/f33b6b8c-8ff8-4ef6-96de-f1e4bc07fb06)**
 
 ---
 
