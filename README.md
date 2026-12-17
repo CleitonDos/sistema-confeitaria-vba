@@ -32,41 +32,41 @@ git clone https://github.com/CleitonDos/sistema-confeitaria-vba.git
 
 Ao abrir a planilha, o botão **FORMULÁRIO** abre a janela onde o usuário navega por todo o sistema.
 
-![Tela inicial](prints/tela-inicial.png)
+![Tela inicial](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/8cc95b847b5cf398868d366b0c14619d03d64dec/tela%20inicial%20ao%20abrir%20formulario.png)
 
 ### Relatório de custo de produção
 
 Lista todos os produtos cadastrados com os custos de massa, recheio, gás e embalagem, o rendimento, o custo unitário e o custo total. Dê um **duplo clique** sobre a receita para ver a foto do produto pronto.
 
-![Relatório de custo de produção](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/f4f035108e7974842b2084bb88b986987be9281c/tela%20inicial%20ao%20abrir%20formulario.png)
+![Relatório de custo de produção](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/8cc95b847b5cf398868d366b0c14619d03d64dec/Tela%20Relatorio%20Custo%20de%20Produ%C3%A7%C3%A3o.png)
 
 ### Cadastro de matéria-prima
 
 Primeiro ícone. Permite visualizar, incluir, editar e excluir ingredientes (ingrediente, grupo, quantidade, medida e valor), com filtros por nome e por grupo. Os grupos podem ser criados (**+**) ou removidos (**X**). O sistema não deixa apagar itens usados em receitas.
 
-![Cadastro de matéria-prima](prints/cadastro-materia-prima.png)
+![Cadastro de matéria-prima](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/8cc95b847b5cf398868d366b0c14619d03d64dec/Tela%20Cadastro%20de%20Materia%20Prima.png)
 
 ### Cadastro de embalagens
 
 Segundo ícone (caixa). Permite visualizar, incluir, editar e excluir as embalagens, com o valor unitário calculado.
 
-![Cadastro de embalagens](prints/cadastro-embalagens.png)
+![Cadastro de embalagens](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/8cc95b847b5cf398868d366b0c14619d03d64dec/Tela%20Cadastro%20de%20Embalagem.png)
 
 ### Cadastro de receitas
 
 Terceiro ícone (caderno). Cadastro da receita com ingredientes da massa, do recheio e da cobertura, embalagem, tempo de forno, temperatura, vazão e preço do gás. Também permite editar receitas já cadastradas e trocar a imagem do produto.
 
-![Cadastro de receitas](prints/cadastro-receitas.png)
+![Cadastro de receitas](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/8cc95b847b5cf398868d366b0c14619d03d64dec/Tela%20Cadastro%20de%20Receitas.png)
 
 ### Impressão de receitas e simulador de produção
 
 Quinto ícone (caderno com lápis). À esquerda, a lista de receitas com a imagem do produto. À direita, o simulador: escolha a receita, informe quantas receitas vai produzir e clique no botão azul para listar os ingredientes e o custo. O botão branco salva a receita em PDF.
 
-![Impressão de receitas e simulador de produção](prints/impressao-receitas.png)
+![Impressão de receitas e simulador de produção](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/afc981c2623ffc908310ae78079e43a7485979c4/Tela%20impess%C3%A3o%20Receita.png)
 
 **Exemplo de PDF gerado:**
 
-![PDF da receita](prints/pdf-receita.png)
+![PDF da receita](https://github.com/CleitonDos/sistema-confeitaria-vba/blob/afc981c2623ffc908310ae78079e43a7485979c4/PDF%20Receita.png)
 
 ---
 
